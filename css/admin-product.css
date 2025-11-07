@@ -1,0 +1,80 @@
+@import url(./global.css);
+body {
+    background-color: var(--bg-color);
+}
+.product-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 16px;
+    width: 35%;
+    background-color: var(--surface); 
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.10);
+}
+.input-wrap{
+    width: 100%;
+    padding: 10px;  
+}
+.input {
+    padding: 8px 14px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid black;
+    width: 100%;
+}
+.product-btn {
+    background: var(--primary);
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: var(--bg-color);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+}
+.product-btn:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+#category{
+    padding: 7px;
+    border-radius: 6px;
+    font-size: medium;
+    font-weight: bold;
+    color: var(--primary);
+}
+.see-product{
+    margin: 0 20px 30px 20px;
+    display: grid;
+    justify-content: center;
+    grid-template-columns: repeat(auto-fill,minmax(23%,250px));
+    gap: 25px;
+    align-items: start;
+}
+.label{
+    align-items: center;
+    text-align: center;
+    margin: 30px 0;
+}
+.see-product .product-box{
+    padding: 20px;
+    text-align: center;
+    border: 1px solid var(--primary);
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.10);
+    background-color: var(--surface);
+    border-radius: 15px;
+}
+.product-box h2{
+    margin: 0 0 12px;
+}
+.product-box h4{
+    margin: 8px 0;
+}
+.product{
+    padding: 5px 0;
+}

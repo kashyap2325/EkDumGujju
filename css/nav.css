@@ -1,0 +1,31 @@
+@import url(./global.css);
+
+
+.navbar {
+    background-color: var(--surface);
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 20px;
+    align-items: center;
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.1);
+}
+.links {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+    list-style: none;
+
+    a {
+        text-decoration: none;
+        font-weight: 500;
+        letter-spacing: 1px;
+        color: var(--surface-text);
+
+        &:hover {
+            color: var(--primary);
+            transition: color 0.3s ease-in-out;
+        }
+
+    }
+}

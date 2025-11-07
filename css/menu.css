@@ -1,0 +1,35 @@
+@import url(./global.css);
+.category{
+    padding: 7px;
+    border-radius: 6px;
+    font-size: medium;
+    font-weight: bold;
+    color: var(--primary);
+}
+.menu{
+    display: flex;
+    flex-direction: column;
+    gap:30px;
+    padding: 10px;
+    text-align: center;
+}
+.menu-list{
+    display: flex;
+    flex-wrap: wrap;
+    gap:70px;
+    padding: 0 200px;
+    justify-content: center;
+    align-items: center;
+}
+.menu-item img {
+    max-width: 300px;
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}
+.menu-item{
+    display: flex;
+    flex-direction:column ;
+    font-size: large;
+    font-weight: bold;
+}

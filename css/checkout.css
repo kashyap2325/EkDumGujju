@@ -1,0 +1,145 @@
+@import url(./global.css);
+
+body {
+  font-family: 'Helvetica Neue', sans-serif;
+  background-color: var(--bg-color);
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  flex: 1;
+  padding: 20px;
+  color: var(--surface-text);
+}
+
+h1 {
+  font-size: 28px;
+  font-weight: bold;
+}
+
+h2 {
+  font-size: 16px;
+  margin-top: 30px;
+  margin-bottom: 10px;
+}
+
+form input[type="text"],
+form input[type="email"] {
+  width: 100%;
+  padding: 12px;
+  margin: 6px 0;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background-color: var(--surface);
+}
+
+.radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.radio-group label {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--primary);
+  border-radius: 8px;
+  background-color: var(--surface);
+  cursor: pointer;
+}
+
+.radio-group input[type="radio"] {
+  margin-top: 5px;
+}
+
+.card-details {
+  display: flex;
+  gap: 10px;
+}
+
+.card-details input {
+  flex: 1;
+}
+
+/* --- Order Summary --- */
+.summary {
+  margin: 20px 0;
+}
+
+.item {
+  display: flex;
+  justify-content: space-between;  /* ensures price goes to right */
+  align-items: flex-start;
+  margin-bottom: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+}
+
+.item-details {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.item-name {
+  font-weight: 600;
+  color: var(--surface-text);
+}
+
+.item-qty {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+/* Price styling */
+.item-price {
+  color: var(--primary);
+  font-weight: 600;
+  font-size: 15px;
+  white-space: nowrap;
+  text-align: right;
+  min-width: 70px;
+}
+
+/* --- Totals --- */
+.price {
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+  margin-bottom: 20px;
+}
+
+.price div {
+  display: flex;
+  justify-content: space-between;
+  margin: 5px 0;
+}
+
+.total {
+  font-weight: bold;
+}
+
+/* --- Button --- */
+button {
+  background-color: var(--primary);
+  color: white;
+  padding: 14px 24px;
+  border: none;
+  border-radius: 24px;
+  cursor: pointer;
+  font-size: 14px;
+  float: right;
+  transition: all 0.3s ease-out;
+}
+
+button:hover {
+  opacity: 0.85;
+}

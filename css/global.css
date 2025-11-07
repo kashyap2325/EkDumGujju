@@ -1,0 +1,21 @@
+:root{
+--bg-color: #FFF9F6;              /* Light cream background */
+  --primary: #D87042;               /* Warm orange (button color) */
+  --secondary: #FAE9E2;             /* Light peach (input background & button hover) */
+  
+  --text-heading: #1E1E1E;          /* Bold dark heading text */
+  --text-body: #5A5A5A;             /* Medium gray body text */
+  --text-placeholder: #B8A9A3;      /* Soft brownish-gray placeholder text */
+
+  --surface: #FFFFFF;               /* Form and card surface white */
+  --surface-text: #333333;          /* Text on surface elements */
+
+  --danger: #D64545;  
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}

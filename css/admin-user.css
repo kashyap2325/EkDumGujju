@@ -1,0 +1,53 @@
+@import url(./global.css);
+
+body {
+    background-color: var(--bg-color);
+}
+.box-container{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, 400px);
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+}
+.box{
+    display: flex;
+    flex-direction: column;
+    border: 1px solid #222;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    background-color: #fff;
+    border-radius: 10px;
+    padding: 20px;
+    gap: 10px;
+}
+.user-form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.user-form>select{
+    padding: 5px 10px;
+    border-radius: 7px;
+}
+.label{
+   font-size: xx-large;
+   align-items: center;
+   text-align: center;
+   margin: 30px 0;
+}
+.user-btn {
+    background: var(--primary);
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: var(--bg-color);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    
+}
+.user-btn:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}

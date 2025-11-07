@@ -1,0 +1,50 @@
+@import url(./global.css);
+body {
+    background-color: var(--bg-color);
+}
+.update-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    margin: 0 auto;
+    margin-top: 50px;
+    padding: 20px;
+    border-radius: 16px;
+    width: 35%;
+    background-color: var(--surface); 
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.10);
+}
+.input-wrap{
+    width: 100%;
+         
+}
+.input {
+    padding: 8px 14px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid black;
+    width: 100%;
+}
+.update-btn {
+    background: var(--primary);
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: var(--bg-color);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+}
+.update-btn:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+.input-wrap img {
+    margin-top: 10px;
+    max-width:100px;
+    width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+}

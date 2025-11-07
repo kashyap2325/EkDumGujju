@@ -1,0 +1,63 @@
+@import url(./global.css);
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: var(--bg-color);
+}
+
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 16px;
+    width: 35%;
+    background-color: var(--surface); 
+    box-shadow: 10px 10px 10px rgba(0, 0, 0, 0.10);
+   
+}
+.input-wrap{
+    width: 100%;
+    
+}
+.input {
+    padding: 8px 14px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid var(--primary);
+    width: 100%;
+}
+
+.login-btn {
+    background: var(--primary);
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: var(--bg-color);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    
+}
+.login-btn:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+
+.login-box {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 440px;
+    height: 480px;
+    padding: 30px;
+}
+.link{
+    text-decoration: none;
+    color: var(--primary);
+}

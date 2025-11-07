@@ -1,0 +1,49 @@
+@import url(./global.css);
+body {
+    background-color: var(--bg-color);
+}
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+    width: 35%; 
+}
+.input-wrap{
+    width: 100%;  
+}
+.input {
+    padding: 8px 14px;
+    border-radius: 8px;
+    outline: none;
+    border: 1px solid black;
+    width: 100%;
+}
+
+.contact-btn {
+    background: var(--primary);
+    padding: 8px 14px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    color: var(--bg-color);
+    font-weight: bold;
+    letter-spacing: 0.1em;
+    cursor: pointer;
+    
+}
+.contact-btn:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+.contact{
+    flex-direction: column;
+    color: var(--text-heading);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.inner-contact{
+    padding:10px 0;
+}

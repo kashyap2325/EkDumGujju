@@ -1,0 +1,98 @@
+@import url(./global.css);
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #fff9f8;
+  color: #2e1b1a;
+}
+.cart-container {
+  max-width: 800px;
+  margin: 50px auto;
+  padding: 0 20px;
+}
+h1 {
+  font-size: 2rem;
+  margin-bottom: 30px;
+}
+.cart-items {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+.item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #fff;
+  border-radius: 12px;
+  padding: 10px;
+}
+.details {
+  flex: 1;
+  margin-left: 15px;
+}
+.details h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+.details p {
+  margin: 3px 0 0;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
+.quantity p{
+    margin: 3px 0 0;
+  font-size: 0.9rem;
+  color: var(--primary);
+}
+.summary {
+  margin-top: 40px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.summary h2 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+}
+
+.summary-row, .summary-total {
+  display: flex;
+  justify-content: space-between;
+  margin: 10px 0;
+}
+
+.summary-total {
+  font-size: 1.1rem;
+  font-weight: bold;
+}
+
+.checkout {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  background: var(--primary);
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: bold;
+  color: var(--surface);
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.checkout:hover {
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+.remove{
+  padding-left: 10px;
+}
+.remove a{
+    color: var(--primary);
+}
+.remove a:hover{
+    opacity: .8; 
+    transition: all 0.3s ease-out;
+}
+
