@@ -1,7 +1,9 @@
 @import url(./global.css);
+
 body {
     background-color: var(--bg-color);
 }
+
 .content{
     display: flex;
     justify-content: center;
